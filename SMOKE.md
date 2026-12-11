@@ -1,0 +1,2 @@
+# Registro de smoke tests
+
